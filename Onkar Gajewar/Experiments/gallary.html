@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid gallary</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap">
+
+
+
+    <style>
+        body
+        {
+            margin: 0;
+            padding: 20px;
+             font-family: Arial;
+            background-color: darkcyan;
+        }
+        h1
+        {
+            text-align: center;
+            font-family: "Caveat", cursive;
+            letter-spacing: 2px;
+            color: chocolate;
+            font-size: 50px;
+        
+        }
+        .item img
+        {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+            transition: transform 0.6s;
+        }
+      
+        .item img:hover
+        {
+            transform: scale(1.15);
+        }
+        .gallary
+        {
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            grid-auto-rows: 300px;
+            gap: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        .first
+        {
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+        .second
+        {
+            grid-column: span 1;
+        }
+        .third
+        {
+            grid-row: span 1;
+        }
+        .fourth
+        {
+            grid-column: span 2;
+            grid-row: span 2;
+
+        }
+        .fifth , .sixth
+        {
+           grid-row:  span 1;
+        }        
+        .item
+        {
+            position: relative;
+            overflow: hidden;
+            border-radius: 20px;
+        }
+        .item h3
+        {
+            position: absolute;
+            color: azure;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px black;
+            bottom: 0;
+            margin: 0;
+            padding: 15px 12px;
+            font-size: 15px;
+            background: transparent;
+        }
+        @media (max-width:760px)
+        {
+            .gallary
+            {
+                grid-template-columns: repeat(2,1fr);
+                grid-auto-rows: 280px;
+                gap: 15px;
+            }
+            .first, .second
+            {
+                grid-column: span  1;
+            }
+            .item img
+            {
+                object-fit: cover;
+            }
+        }
+        @media(max-width:480px)
+        {
+            .gallary
+            {
+                grid-template-columns: 1fr;
+                grid-auto-rows: 280px;
+                gap: 15px;
+            }
+            .first, .second, .third
+            {
+                grid-column:  span 1;
+                grid-row: span 1;
+            }
+            .item h3
+            {
+                font-size: 15px;
+            }
+        }
+
+
+
+
+    </style>
+</head>
+<body>
+    <h1>Colors of Kolhapur Festivals.....</h1>
+    <div class="gallary">
+        <div class="item first">
+            <img src="/Ambabai.jpg" alt="">
+            <h3>  Karveer Nivasini Aai Ambabai </h3>
+        </div>
+ <div class="item second">
+            <img src="/Bhandara.png" alt="">
+            <h3> Bhandara Utsav</h3>
+        </div>
+         <div class="item third">
+            <img src="/Dasara.jpg" alt="">
+            <h3> Shahi Dasara</h3>
+        </div> 
+        <div class="item fourth">
+            <img src="/Jyotiba.jpg" alt="">
+            <h3>Dakhhan Cha Raja </h3>
+        </div>
+         <div class="item fifth">
+            <img src="/Deeputsav.jpg" alt="">
+            <h3>Panchganga Ghat Deeputsav</h3>
+        </div> 
+        <div class="item sixth">
+            <img src="/ganesh.jpg" alt="">
+            <h3>Ganesh Utsav</h3>
+        </div>
+         
+</div>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js" integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
+</head>
+<script>
+    $(document).ready(function(){
+        $("#chngtxt").click(function(){
+            $("#heading").text("welcome to the jquery");
+    
+    });
+        $("#btnhide").click(function(){
+            ("#image").hide();
+
+        });
+        $("#btnshow").mouseover(function(){
+            $("#image").show();
+        });
+});
+
+    attr("src","./img/images/a-single-incandescent-light-bulb-on-a-black-background-photo.jpeg")
+
+</script>
+<body>
+    <h1 id="heading">Good Morning</h1>
+
+    <img src="./images/Ambabai.jpg" alt="" id="image"> <br>
+
+    <button id="chngtxt">Change Text</button>
+    <button id="chngclr">Change Color</button>
+    <button id="btnhide">Hide</button>
+    <button id="btnshow">Show</button>
+    <img src="images/a-single-incandescent-light-bulb-on-a-black-background-photo.jpeg" alt="" id="proing" height="300" width="500"><br>
+    
+    <button id="btn1">ON</button>
+    <button id="btn2">OFF</button>
+
+</body>
+</html>

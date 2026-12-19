@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Trip</title>
+    <link rel="icon" href="/booking.png">
+    <h1 style="text-align: center;">Book My trip</h1>
+</head>
+
+<body style="background-color: aqua;">
+    <form action="">
+        <fieldset>
+            <table>
+                <tr>
+                    <td>
+                        <label for="">
+                            <b>Name:</b>
+                        </label>
+                    </td>
+                    <td>
+                        <input type="text " placeholder="Enter Your Full Name " required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="">
+                            <b>Email ID:</b00>
+                        </label>
+                    </td>
+                    <td>
+                        <input type="email" placeholder="abc@gmail.com"required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="">
+                            <b>Password:</b>
+                        </label>
+                    </td>
+                    <td><label for=""><input type="password"></label required></td>
+                </tr>
+                <tr>
+                    <td><label for=""><b>Mobile No.:</b></label></td>
+                    <td><input type="tel" minlength="5" maxlength="10"></td>
+                </tr>
+
+                <tr>
+                    <td><b>No. of Travelers:</b></td>
+                    <td><input type="number" value="1" required></td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for=""><b>Date:</b></label>
+                    </td>
+                    <td><input type="date" required></td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="Destination"><b>Destination:</b></label>
+                    </td>
+                
+                    <td><select name="Destination" >
+
+                        <option value="">Select your destination </option>
+                        <option value="">Pune</option>
+                        <option value="">Mumbai</option>
+                    </select> 
+                        
+                        
+                        </td> </tr>
+
+
+
+                <tr>
+                    <td>
+                        <label for="Gender">Select Gender:</label>
+                    </td>
+
+                    <td><input type="radio" name="Gender" value="male">
+                        <label for="male">male</label>
+                        <input type="radio" name="Gender" value="female">
+                        <label for="female">female</label>
+ </td>
+ </tr>
+                
+                 <tr><td>   <label for="Travel">Travel type</label></td>
+                <td><input type="checkbox">Adventure</td><td>
+                <input type="checkbox">Simple
+                </td> <td><input type="checkbox">Cultural</td></tr>
+                <tr>
+                    <td>
+                    <label for="Comment">Additional Comments:</label>
+                    </td>
+                    <td>
+                    <textarea name="" id="" rows="3" ></textarea>
+                    </td>
+                 </tr>
+
+                </table>
+
+            </fieldset><input type="submit" value="Book"style="background-color: chartreuse; font-size: large;color: blue;">
+            <input type="reset" value="Clear">
+    </form>
+</body>
+
+</html>
